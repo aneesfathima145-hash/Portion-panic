@@ -1,2 +1,2 @@
 # Portion-panic
-sorry in 350 character  Potion Panic is a 100% offline HTML5 potion-shop game built with 5 local files (HTML, CSS, Canvas 2D art, Web Audio SFX, and JS engine). Brew 20 magical recipes from 5 ingredients using touch or keyboard, serve 6 animated customers before patience runs out, chase combos across harder waves, and save your best score locally.
+During play, customers arrive at three counter spots with diminishing patience bars. Tossing Moonberry, Ember Root, Star Dew, Nightshade, or Fairy Moss in any order brews the matching elixir. Fast deliveries build up to a 5x combo multiplier, while higher levels introduce complex three-ingredient orders, brisker customer arrivals, and tighter timers until all three hearts are lost or you restart your shift.
